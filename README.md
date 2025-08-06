@@ -1,1 +1,1 @@
-# Clase-miner-a
+# Clase-mineria
